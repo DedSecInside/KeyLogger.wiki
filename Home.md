@@ -7,4 +7,4 @@
 - [x] Nice User Interface 
 - [x] E-mail the logs in every minute.
 - [x] User Account ( Currently limited to 1/PC)
-- [] Controls And Management
+- [ ] Controls And Management
